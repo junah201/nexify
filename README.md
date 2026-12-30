@@ -1,5 +1,8 @@
 # Nexify
 
+> [!WARNING]
+> Nexify is no longer maintained. The last release is 0.7.3. See [#16](https://github.com/junah201/nexify/issues/16) for details.
+
 <p align="center">
 <a href="https://pypi.org/project/nexify" target="_blank">
     <img src="https://img.shields.io/pypi/v/nexify?color=%2334D058&label=pypi%20package" alt="Package version">
